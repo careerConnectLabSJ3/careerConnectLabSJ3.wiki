@@ -9,10 +9,7 @@ Use Git, Node.js 22.13 or newer in the Node 22 line, npm, and access to a MongoD
 ```sh
 git clone https://github.com/careerConnectLabSJ3/careerConnectLabSJ3.git
 cd careerConnectLabSJ3
-git checkout develop
-npm ci
-npm ci --prefix src/server
-npm ci --prefix src/client
+npm run build
 ```
 
 ## Configure the backend
@@ -50,8 +47,8 @@ Open `http://localhost:5173`. Vite proxies `/api` requests to port 3000. If the 
 ## Serve the built frontend
 
 ```sh
-npm --prefix src/client run build
-node src/server/bin/www.js
+npm run build
+npm run start
 ```
 
 Open `http://localhost:3000` with the default port. The backend serves the generated client `dist` directory. This is a run procedure, not a production-security certification.
